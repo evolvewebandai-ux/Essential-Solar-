@@ -1,0 +1,6 @@
+{
+  "name": "Essential Solar Jamaica",
+  "description": "Premium solar energy solutions for Jamaican homes and businesses. Clean energy, backup power, and energy independence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
